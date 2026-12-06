@@ -1,5 +1,5 @@
 ```bash
-# kitty.conf -- starter configuration for kitty 0.47
+ kitty.conf -- starter configuration for kitty 0.47
 # Full reference: https://sw.kovidgoyal.net/kitty/conf/
 # Useful commands:
 #   kitty +list-fonts          list available fonts
@@ -48,7 +48,11 @@ background_opacity 1.0
 # remember_window_size yes
 # initial_window_width  100c
 # initial_window_height 30c
-# window_border_width 1pt
+# Border around each split window; the focused one gets active_border_color.
+active_border_color   #00ff00
+inactive_border_color #ff0000
+window_border_width   2pt
+draw_minimal_borders  no
 hide_window_decorations no
 # Single window per OS window; kitty tabs/windows live inside.
 confirm_os_window_close 0
@@ -99,7 +103,7 @@ bell_on_tab "🔔 "
 # ctrl+shift+enter new window, ctrl+shift+tab switch tab, ctrl+shift+ +/- zoom.
 # Add your own below, e.g.:
 # Splits: ctrl+shift+9 = window below (horizontal divider), ctrl+shift+8 = window beside
-map ctrl+shift+9 launch --location=hsplit
+map ctrl+shift+9 launch --location=hsplit --cwd=current
 map ctrl+shift+8 combine : goto_layout splits : launch --location=vsplit --cwd=current
 # Pane navigation: cycle through open panes (windows)
 map ctrl+tab next_window
