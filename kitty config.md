@@ -1,5 +1,4 @@
 ```bash
- kitty.conf -- starter configuration for kitty 0.47
 # Full reference: https://sw.kovidgoyal.net/kitty/conf/
 # Useful commands:
 #   kitty +list-fonts          list available fonts
@@ -53,6 +52,8 @@ active_border_color   #00ff00
 inactive_border_color #ff0000
 window_border_width   2pt
 draw_minimal_borders  no
+# Also draw borders when only a single window is visible (no splits):
+draw_window_borders_for_single_window yes
 hide_window_decorations no
 # Single window per OS window; kitty tabs/windows live inside.
 confirm_os_window_close 0
