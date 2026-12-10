@@ -1,5 +1,4 @@
 ```bash
-# Full reference: https://sw.kovidgoyal.net/kitty/conf/
 # Useful commands:
 #   kitty +list-fonts          list available fonts
 #   kitty +kitten themes       interactive color theme picker
@@ -54,7 +53,7 @@ window_border_width   2pt
 draw_minimal_borders  no
 # Also draw borders when only a single window is visible (no splits):
 draw_window_borders_for_single_window yes
-hide_window_decorations no
+hide_window_decorations yes
 # Single window per OS window; kitty tabs/windows live inside.
 confirm_os_window_close 0
 
