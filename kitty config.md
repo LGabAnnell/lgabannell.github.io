@@ -1,4 +1,5 @@
 ```bash
+# Full reference: https://sw.kovidgoyal.net/kitty/conf/
 # Useful commands:
 #   kitty +list-fonts          list available fonts
 #   kitty +kitten themes       interactive color theme picker
